@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Triguna Clarks Inn | Luxury Hotel in Kurnool</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            gold: '#D4AF37',
+                            goldHover: '#B59227',
+                            navy: '#0F172A',
+                            navyLight: '#1E293B',
+                            accent: '#C5A059'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <!-- Top Info Bar -->
+    <div class="bg-brand-navy text-slate-300 text-xs py-2 px-4 sm:px-8 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex items-center gap-6">
+                <span><i class="fa-solid fa-location-dot text-brand-gold mr-1.5"></i> Sampath Nagar, Kurnool</span>
+                <span class="hidden md:inline"><i class="fa-solid fa-clock text-brand-gold mr-1.5"></i> Check-in: 2:00 PM | Check-out: 12:00 PM</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="tel:06301958505" class="hover:text-brand-gold transition-colors font-medium"><i class="fa-solid fa-phone text-brand-gold mr-1.5"></i> +91 63019 58505</a>
+                <span class="text-slate-600">|</span>
+                <span class="bg-emerald-500/20 text-emerald-400 px-2 py-0.5 rounded text-[11px] font-semibold border border-emerald-500/30">
+                    <i class="fa-solid fa-star text-amber-400 mr-1"></i>4.0 / 5 (3,858+ Reviews)
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8 h-20 flex items-center justify-between">
+            <!-- Brand Logo -->
+            <a href="#" class="flex flex-col">
+                <span class="font-serif text-2xl font-bold tracking-tight text-slate-900">TRIGUNA <span class="text-brand-gold">CLARKS INN</span></span>
+                <span class="text-[10px] tracking-widest text-slate-500 uppercase font-semibold">Kurnool • Andhra Pradesh</span>
+            </a>
+
+            <!-- Desktop Nav Links -->
+            <nav class="hidden lg:flex items-center gap-8 text-sm font-semibold text-slate-700">
+                <a href="#overview" class="hover:text-brand-gold transition-colors">Overview</a>
+                <a href="#rooms" class="hover:text-brand-gold transition-colors">Rooms & Rates</a>
+                <a href="#amenities" class="hover:text-brand-gold transition-colors">Amenities</a>
+                <a href="#attractions" class="hover:text-brand-gold transition-colors">Local Tourism</a>
+                <a href="#reviews" class="hover:text-brand-gold transition-colors">Guest Reviews</a>
+                <a href="#location" class="hover:text-brand-gold transition-colors">Location</a>
+            </nav>
+
+            <!-- CTA Button -->
+            <div class="flex items-center gap-3">
+                <a href="#booking-widget" class="bg-brand-gold hover:bg-brand-goldHover text-white text-sm font-bold px-5 py-2.5 rounded-lg shadow-md hover:shadow-lg transition-all duration-200">
+                    Reserve Room
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-brand-navy text-white py-20 lg:py-28 overflow-hidden">
+        <div class="absolute inset-0 z-0 opacity-25 bg-[url('https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1920&q=80')] bg-cover bg-center"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-brand-navy via-brand-navy/90 to-transparent z-0"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-8">
+            <div class="max-w-2xl">
+                <div class="inline-flex items-center gap-2 bg-brand-gold/20 border border-brand-gold/40 text-brand-gold text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-4">
+                    <i class="fa-solid fa-crown text-xs"></i> 4-Star Hospitality Experience
+                </div>
+                <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+                    Discover Comfort, Luxury & Heritage in Kurnool
+                </h1>
+                <p class="text-slate-300 text-lg leading-relaxed mb-8">
+                    Located behind Srinivasa Plaza, minutes from Kurnool RTC Bus Stand & Kurnool City Railway Station. Enjoy free Wi-Fi, lavish breakfast, and warm Andhra hospitality.
+                </p>
+
+                <div class="flex flex-wrap gap-4 items-center">
+                    <div class="flex items-center gap-2 bg-slate-800/80 backdrop-blur px-4 py-2 rounded-lg border border-slate-700">
+                        <i class="fa-solid fa-wifi text-brand-gold"></i>
+                        <span class="text-xs font-medium">Free High-Speed Wi-Fi</span>
+                    </div>
+                    <div class="flex items-center gap-2 bg-slate-800/80 backdrop-blur px-4 py-2 rounded-lg border border-slate-700">
+                        <i class="fa-solid fa-utensils text-brand-gold"></i>
+                        <span class="text-xs font-medium">Free Breakfast Buffet</span>
+                    </div>
+                    <div class="flex items-center gap-2 bg-slate-800/80 backdrop-blur px-4 py-2 rounded-lg border border-slate-700">
+                        <i class="fa-solid fa-square-parking text-brand-gold"></i>
+                        <span class="text-xs font-medium">Spacious On-Site Parking</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Real-Time Booking & Cost Estimator Bar -->
+    <div id="booking-widget" class="relative z-20 max-w-6xl mx-auto px-4 -mt-12 sm:-mt-16">
+        <div class="bg-white rounded-2xl shadow-xl border border-slate-100 p-6 sm:p-8">
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-6">
+                <!-- Check In -->
+                <div class="w-full lg:w-1/5">
+                    <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">Check-in Date</label>
+                    <div class="relative">
+                        <input type="date" id="checkin" value="2026-08-15" class="w-full bg-slate-50 border border-slate-200 rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-800 focus:ring-2 focus:ring-brand-gold focus:outline-none">
+                    </div>
+                </div>
+
+                <!-- Check Out -->
+                <div class="w-full lg:w-1/5">
+                    <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">Check-out Date</label>
+                    <div class="relative">
+                        <input type="date" id="checkout" value="2026-08-16" class="w-full bg-slate-50 border border-slate-200 rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-800 focus:ring-2 focus:ring-brand-gold focus:outline-none">
+                    </div>
+                </div>
+
+                <!-- Guests -->
+                <div class="w-full lg:w-1/5">
+                    <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">Guests & Rooms</label>
+                    <select id="guests" class="w-full bg-slate-50 border border-slate-200 rounded-lg px-3 py-2.5 text-sm font-semibold text-slate-800 focus:ring-2 focus:ring-brand-gold focus:outline-none">
+                        <option value="1">1 Guest (1 Room)</option>
+                        <option value="2" selected>2 Guests (1 Room)</option>
+                        <option value="3">3 Guests (1 Room)</option>
+                        <option value="4">4 Guests (2 Rooms)</option>
+                    </select>
+                </div>
+
+                <!-- Live Price Calculation -->
+                <div class="w-full lg:w-1/4 bg-slate-50 p-4 rounded-xl border border-slate-200 flex flex-col justify-center">
+                    <span class="text-xs text-slate-500 font-medium">Calculated Estimate (<span id="night-count">1</span> Night):</span>
+                    <div class="flex items-baseline gap-2">
+                        <span class="text-2xl font-bold text-slate-900" id="total-price">₹2,867</span>
+                        <span class="text-xs text-emerald-600 font-semibold">+ Free Cancellation</span>
+                    </div>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="w-full lg:w-auto">
+                    <button onclick="openBookingModal()" class="w-full lg:w-auto bg-brand-gold hover:bg-brand-goldHover text-white font-bold px-8 py-3.5 rounded-xl shadow-lg transition-all duration-200 flex items-center justify-center gap-2 whitespace-nowrap">
+                        <i class="fa-solid fa-bolt"></i> Book Live Now
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Overview & About Section -->
+    <section id="overview" class="py-20 max-w-7xl mx-auto px-4 sm:px-8">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <span class="text-brand-gold font-bold text-sm tracking-widest uppercase">Welcome To Triguna Clarks Inn</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-slate-900 mt-2 mb-6">
+                    Relaxed 4-Star Comfort in the Heart of Kurnool
+                </h2>
+                <p class="text-slate-600 leading-relaxed mb-4">
+                    Set behind the bustling Srinivasa Plaza shopping centre, Triguna Clarks Inn offers stylish modern accommodations tailored for both business travelers and vacationing families. 
+                </p>
+                <p class="text-slate-600 leading-relaxed mb-6">
+                    With prime connectivity—just 2 km from Konda Reddy Fort & Kurnool City Train Station, and moments away from the RTC Bus Stand—you enjoy seamless access to famous destinations like Belum Caves and Orvakal Rock Garden.
+                </p>
+
+                <div class="grid grid-cols-2 gap-4 pt-4 border-t border-slate-100">
+                    <div>
+                        <span class="block text-2xl font-bold text-slate-900">3,800+</span>
+                        <span class="text-xs text-slate-500">Verified Guest Reviews</span>
+                    </div>
+                    <div>
+                        <span class="block text-2xl font-bold text-slate-900">4.0 / 5.0</span>
+                        <span class="text-xs text-slate-500">Star Rating on Google</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="relative">
+                <div class="rounded-2xl overflow-hidden shadow-2xl">
+                    <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=80" alt="Hotel Interior Room" class="w-full h-[400px] object-cover">
+                </div>
+                <div class="absolute -bottom-6 -left-6 bg-brand-navy text-white p-6 rounded-2xl shadow-xl hidden sm:block max-w-xs">
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-utensils text-2xl text-brand-gold"></i>
+                        <div>
+                            <h4 class="font-bold text-sm">Delicious Dining</h4>
+                            <p class="text-xs text-slate-300">Varied multi-cuisine breakfast buffet served daily.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms & Rates Section -->
+    <section id="rooms" class="py-20 bg-slate-100/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-brand-gold font-bold text-sm tracking-widest uppercase">Accommodations</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-slate-900 mt-2">Spacious & Modern Rooms</h2>
+                <p class="text-slate-600 mt-3">Designed with premium bedding, climate control, and modern amenities for a soothing stay.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Executive Room -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300 border border-slate-200 flex flex-col">
+                    <div class="relative h-56">
+                        <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=600&q=80" alt="Executive Room" class="w-full h-full object-cover">
+                        <span class="absolute top-4 right-4 bg-emerald-600 text-white text-xs font-bold px-3 py-1 rounded-full shadow">Best Value</span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="font-serif text-xl font-bold text-slate-900">Executive Room</h3>
+                                <span class="text-xs font-semibold bg-slate-100 text-slate-700 px-2 py-1 rounded">2 Adults</span>
+                            </div>
+                            <p class="text-slate-500 text-sm mb-4">Comfortable queen bed with quiet city view, dedicated workspace, and en-suite bath.</p>
+                            
+                            <ul class="text-xs text-slate-600 space-y-2 mb-6">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Free High-Speed Wi-Fi</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Air Conditioning</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Complimentary Breakfast</li>
+                            </ul>
+                        </div>
+
+                        <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+                            <div>
+                                <span class="text-xs text-slate-400 line-through">₹3,200</span>
+                                <div class="text-xl font-bold text-slate-900">₹2,867 <span class="text-xs text-slate-500 font-normal">/ night</span></div>
+                            </div>
+                            <button onclick="selectRoom('Executive Room', 2867)" class="bg-slate-900 hover:bg-brand-gold text-white text-xs font-bold px-4 py-2.5 rounded-lg transition-colors">
+                                Select Room
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Deluxe Room -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300 border border-slate-200 flex flex-col">
+                    <div class="relative h-56">
+                        <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=600&q=80" alt="Deluxe Room" class="w-full h-full object-cover">
+                        <span class="absolute top-4 right-4 bg-brand-gold text-white text-xs font-bold px-3 py-1 rounded-full shadow">Popular</span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="font-serif text-xl font-bold text-slate-900">Deluxe King Room</h3>
+                                <span class="text-xs font-semibold bg-slate-100 text-slate-700 px-2 py-1 rounded">2 Adults + 1 Child</span>
+                            </div>
+                            <p class="text-slate-500 text-sm mb-4">Extra space with plush King mattress, tea/coffee maker, LED TV, and luxury toiletries.</p>
+                            
+                            <ul class="text-xs text-slate-600 space-y-2 mb-6">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Free Breakfast Buffet</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Electric Kettle & Tea Kit</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> 24-Hour Room Service</li>
+                            </ul>
+                        </div>
+
+                        <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+                            <div>
+                                <span class="text-xs text-slate-400 line-through">₹3,800</span>
+                                <div class="text-xl font-bold text-slate-900">₹3,306 <span class="text-xs text-slate-500 font-normal">/ night</span></div>
+                            </div>
+                            <button onclick="selectRoom('Deluxe King Room', 3306)" class="bg-slate-900 hover:bg-brand-gold text-white text-xs font-bold px-4 py-2.5 rounded-lg transition-colors">
+                                Select Room
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Family Suite -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300 border border-slate-200 flex flex-col">
+                    <div class="relative h-56">
+                        <img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=600&q=80" alt="Family Suite" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="font-serif text-xl font-bold text-slate-900">Luxury Executive Suite</h3>
+                                <span class="text-xs font-semibold bg-slate-100 text-slate-700 px-2 py-1 rounded">3-4 Guests</span>
+                            </div>
+                            <p class="text-slate-500 text-sm mb-4">Expansive suite featuring separate living area, king bed, sofa set, and premium bathroom fittings.</p>
+                            
+                            <ul class="text-xs text-slate-600 space-y-2 mb-6">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Separate Living Room Area</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> Express Check-In Service</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-500"></i> All Standard Amenities Included</li>
+                            </ul>
+                        </div>
+
+                        <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+                            <div>
+                                <span class="text-xs text-slate-400 line-through">₹4,800</span>
+                                <div class="text-xl font-bold text-slate-900">₹4,200 <span class="text-xs text-slate-500 font-normal">/ night</span></div>
+                            </div>
+                            <button onclick="selectRoom('Luxury Executive Suite', 4200)" class="bg-slate-900 hover:bg-brand-gold text-white text-xs font-bold px-4 py-2.5 rounded-lg transition-colors">
+                                Select Room
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Grid -->
+    <section id="amenities" class="py-20 max-w-7xl mx-auto px-4 sm:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+            <span class="text-brand-gold font-bold text-sm tracking-widest uppercase">Property Highlights</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-slate-900 mt-2">Hotel Amenities & Services</h2>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-6">
+            <div class="bg-white p-6 rounded-xl text-center border border-slate-100 shadow-sm hover:shadow-md transition-shadow">
+                <i class="fa-solid fa-wifi text-3xl text-brand-gold mb-3"></i>
+                <h4 class="font-bold text-sm text-slate-900">Free High-Speed Wi-Fi</h4>
+            </div>
+            <div class="bg-white p-6 rounded-xl text-center border border-slate-100 shadow-sm hover:shadow-md transition-shadow">
+                <i class="fa-solid fa-utensils text-3xl text-brand-gold mb-3"></i>
+                <h4 class="font-bold text-sm text-slate-900">Free Breakfast Buffet</h4>
+            </div>
+            <div class="bg-white p-6 rounded-xl text-center border border-slate-100 shadow-sm hover:shadow-md transition-shadow">
+                <i class="fa-solid fa-square-parking text-3xl text-brand-gold mb-3"></i>
+                <h4 class="font-bold text-sm text-slate-900">Ample Free Parking</h4>
+            </div>
+            <div class="bg-white p-6 rounded-xl text-center border border-slate-100 shadow-sm hover:shadow-md transition-shadow">
+                <i class="fa-solid fa-snowflake text-3xl text-brand-gold mb-3"></i>
+                <h4 class="font-bold text-sm text-slate-900">Full Air Conditioning</h4>
+            </div>
+            <div class="bg-white p-6 rounded-xl text-center border border-slate-100 shadow-sm hover:shadow-md transition-shadow">
+                <i class="fa-solid fa-wheelchair text-3xl text-brand-gold mb-3"></i>
+                <h4 class="font-bold text-sm text-slate-900">Accessible Facility</h4>
+            </div>
+            <div class="bg-white p-6 rounded-xl text-center border border-slate-100 shadow-sm hover:shadow-md transition-shadow">
+                <i class="fa-solid fa-bell-concierge text-3xl text-brand-gold mb-3"></i>
+                <h4 class="font-bold text-sm text-slate-900">24/7 Front Desk</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- Local Attractions / Tourism -->
+    <section id="attractions" class="py-20 bg-brand-navy text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-brand-gold font-bold text-sm tracking-widest uppercase">Explore Kurnool Tourism</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-2">Must-Visit Places Nearby</h2>
+                <p class="text-slate-300 mt-2">Discover rich heritage, dramatic cave systems, and natural wonders surrounding our hotel.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Konda Reddy Fort -->
+                <div class="bg-brand-navyLight border border-slate-800 rounded-2xl overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1599839575945-a9e5af0c3fa5?auto=format&fit=crop&w=600&q=80" alt="Konda Reddy Fort" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-brand-gold uppercase tracking-wider">3.0 km Away</span>
+                        <h3 class="font-serif text-xl font-bold mt-1 mb-2">Konda Reddy Fort</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Historic 12th-century fortress situated in the heart of Kurnool, renowned for its imposing watchtower and rich regional heritage.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Orvakal Rock Garden -->
+                <div class="bg-brand-navyLight border border-slate-800 rounded-2xl overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80" alt="Orvakal Rock Garden" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-brand-gold uppercase tracking-wider">20 km Away</span>
+                        <h3 class="font-serif text-xl font-bold mt-1 mb-2">Orvakal Rock Garden</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            A stunning 1000-acre natural park of ancient silica rock formations surrounded by serene water bodies and walking trails.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Belum Caves -->
+                <div class="bg-brand-navyLight border border-slate-800 rounded-2xl overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=600&q=80" alt="Belum Caves" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-brand-gold uppercase tracking-wider">Day Trip Destination</span>
+                        <h3 class="font-serif text-xl font-bold mt-1 mb-2">Belum Caves</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            The second longest natural cave system in the Indian subcontinent, famous for long passages, speleothems, and underground caverns.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guest Reviews -->
+    <section id="reviews" class="py-20 max-w-7xl mx-auto px-4 sm:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+            <span class="text-brand-gold font-bold text-sm tracking-widest uppercase">Guest Feedback</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-slate-900 mt-2">What Our Guests Say</h2>
+            <div class="flex items-center justify-center gap-1 mt-3 text-amber-400">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star-half-stroke"></i>
+                <span class="text-slate-800 font-bold ml-2">4.0 out of 5 based on 3,858 Google Reviews</span>
+            </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8">
+            <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200">
+                <div class="flex items-center gap-1 text-amber-400 text-xs mb-3">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="text-slate-700 italic mb-4">"It was a great experience staying in this hotel. The staff was very attentive and polite. Spacious rooms, very clean, and conveniently located near the highway with plenty of parking."</p>
+                <span class="font-bold text-slate-900 text-sm block">— Verified Guest (Tripadvisor)</span>
+            </div>
+
+            <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200">
+                <div class="flex items-center gap-1 text-amber-400 text-xs mb-3">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="text-slate-700 italic mb-4">"Super convenient location behind Srinivasa Plaza and very close to Kurnool RTC Bus Stand. The breakfast spread was delicious and varied!"</p>
+                <span class="font-bold text-slate-900 text-sm block">— Business Traveler</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Contact -->
+    <section id="location" class="py-20 bg-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <span class="text-brand-gold font-bold text-sm tracking-widest uppercase">Reach Us</span>
+                    <h2 class="font-serif text-3xl font-bold text-slate-900 mt-2 mb-6">Location & Contact Details</h2>
+
+                    <div class="space-y-4 text-slate-700 text-sm mb-8">
+                        <div class="flex items-start gap-4">
+                            <i class="fa-solid fa-location-dot text-brand-gold text-lg mt-1"></i>
+                            <div>
+                                <strong class="block text-slate-900">Address:</strong>
+                                D no 51, 1 1a-4, Kallur Rd, behind RTC Bustand, Kallur, Sampath Nagar, Kurnool, Andhra Pradesh 518003
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-4">
+                            <i class="fa-solid fa-phone text-brand-gold text-lg"></i>
+                            <div>
+                                <strong class="block text-slate-900">Phone:</strong>
+                                <a href="tel:06301958505" class="text-brand-gold hover:underline font-bold">+91 063019 58505</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-4">
+                            <i class="fa-solid fa-globe text-brand-gold text-lg"></i>
+                            <div>
+                                <strong class="block text-slate-900">Official Portal:</strong>
+                                <a href="https://theclarkshotels.com" target="_blank" class="text-slate-800 hover:underline">theclarkshotels.com</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="https://maps.google.com/?q=Triguna+Clarks+Inn+Kurnool" target="_blank" class="inline-flex items-center gap-2 bg-slate-900 text-white font-bold px-6 py-3 rounded-xl hover:bg-brand-gold transition-colors">
+                        <i class="fa-solid fa-diamond-turn-right"></i> Get Google Maps Directions
+                    </a>
+                </div>
+
+                <!-- Google Maps Preview Frame -->
+                <div class="bg-white p-2 rounded-2xl shadow-md border border-slate-200 h-[380px]">
+                    <iframe 
+                        title="Triguna Clarks Inn Location Map"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3844.757827821369!2d78.038!3d15.828!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTXCsDQ5JzQwLjgiTiA3OMKwMDInMTYuOCJF!5e0!3m2!1sen!2sin!4v1650000000000!5m2!1sen!2sin" 
+                        class="w-full h-full rounded-xl border-0" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-navy text-slate-400 py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8 text-center sm:text-left flex flex-col sm:flex-row justify-between items-center gap-6">
+            <div>
+                <span class="font-serif text-xl font-bold text-white">TRIGUNA <span class="text-brand-gold">CLARKS INN</span></span>
+                <p class="text-xs text-slate-500 mt-1">© 2026 Triguna Clarks Inn Kurnool. All Rights Reserved.</p>
+            </div>
+            <div class="flex gap-6 text-sm">
+                <a href="#overview" class="hover:text-white">Overview</a>
+                <a href="#rooms" class="hover:text-white">Rooms</a>
+                <a href="#amenities" class="hover:text-white">Amenities</a>
+                <a href="#location" class="hover:text-white">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Booking Modal -->
+    <div id="bookingModal" class="fixed inset-0 bg-slate-900/80 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-md w-full p-6 sm:p-8 relative shadow-2xl">
+            <button onclick="closeBookingModal()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-600">
+                <i class="fa-solid fa-xmark text-xl"></i>
+            </button>
+
+            <h3 class="font-serif text-2xl font-bold text-slate-900 mb-1">Confirm Reservation</h3>
+            <p class="text-xs text-slate-500 mb-6">Triguna Clarks Inn, Sampath Nagar, Kurnool</p>
+
+            <form id="reservationForm" onsubmit="handleReservationSubmit(event)" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Full Name</label>
+                    <input type="text" required placeholder="Enter your full name" class="w-full bg-slate-50 border border-slate-200 rounded-lg p-2.5 text-sm focus:ring-2 focus:ring-brand-gold focus:outline-none">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 uppercase mb-1">Phone Number</label>
+                    <input type="tel" required placeholder="10-digit mobile number" class="w-full bg-slate-50 border border-slate-200 rounded-lg p-2.5 text-sm focus:ring-2 focus:ring-brand-gold focus:outline-none">
+                </div>
+
+                <div class="bg-slate-50 p-3 rounded-lg text-xs space-y-1.5 border border-slate-200">
+                    <div class="flex justify-between">
+                        <span class="text-slate-500">Selected Room:</span>
+                        <span class="font-bold text-slate-800" id="modalRoomType">Executive Room</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-slate-500">Total Payable at Hotel:</span>
+                        <span class="font-bold text-brand-gold text-sm" id="modalTotalPrice">₹2,867</span>
+                    </div>
+                </div>
+
+                <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3 rounded-xl shadow transition-colors flex items-center justify-center gap-2 text-sm">
+                    <i class="fa-brands fa-whatsapp text-base"></i> Send Instant WhatsApp Booking
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- JavaScript Logic -->
+    <script>
+        let selectedRoomRate = 2867;
+        let selectedRoomName = "Executive Room";
+
+        function updatePrice() {
+            const checkinVal = new Date(document.getElementById('checkin').value);
+            const checkoutVal = new Date(document.getElementById('checkout').value);
+            
+            if (checkoutVal > checkinVal) {
+                const diffTime = Math.abs(checkoutVal - checkinVal);
+                const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
+                
+                document.getElementById('night-count').innerText = diffDays;
+                const total = diffDays * selectedRoomRate;
+                document.getElementById('total-price').innerText = `₹${total.toLocaleString('en-IN')}`;
+                document.getElementById('modalTotalPrice').innerText = `₹${total.toLocaleString('en-IN')}`;
+            } else {
+                document.getElementById('night-count').innerText = 1;
+                document.getElementById('total-price').innerText = `₹${selectedRoomRate.toLocaleString('en-IN')}`;
+            }
+        }
+
+        function selectRoom(name, rate) {
+            selectedRoomName = name;
+            selectedRoomRate = rate;
+            document.getElementById('modalRoomType').innerText = name;
+            updatePrice();
+            openBookingModal();
+        }
+
+        function openBookingModal() {
+            document.getElementById('bookingModal').classList.remove('hidden');
+        }
+
+        function closeBookingModal() {
+            document.getElementById('bookingModal').classList.add('hidden');
+        }
+
+        function handleReservationSubmit(e) {
+            e.preventDefault();
+            const checkin = document.getElementById('checkin').value;
+            const checkout = document.getElementById('checkout').value;
+            const guests = document.getElementById('guests').value;
+            const total = document.getElementById('total-price').innerText;
+
+            const text = `Hello Triguna Clarks Inn! I would like to book a stay:%0A- *Room:* ${selectedRoomName}%0A- *Check-in:* ${checkin}%0A- *Check-out:* ${checkout}%0A- *Guests:* ${guests}%0A- *Estimated Price:* ${total}`;
+            
+            window.open(`https://wa.me/916301958505?text=${text}`, '_blank');
+            closeBookingModal();
+        }
+
+        document.getElementById('checkin').addEventListener('change', updatePrice);
+        document.getElementById('checkout').addEventListener('change', updatePrice);
+        updatePrice();
+    </script>
+</body>
+</html>
